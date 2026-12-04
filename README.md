@@ -14,7 +14,7 @@ Modelo de clasificación binaria para la detección precoz de cáncer de pulmón
 
 El conjunto de datos cuenta con **309 pacientes** y **15 variables predictoras** (edad, género, tabaquismo, fatiga, tos, alergias, etc.).
 
-* **Fuente original:** [Dataset "Lung Cancer" de Kaggle](https://www.kaggle.com/datasets/shubham1921/lung-cancer) — sustituye por el enlace exacto y la licencia que corresponda.
+* **Fuente original:** [Dataset "Lung Cancer" de Kaggle](https://www.kaggle.com/datasets/mysarahmadbhat/lung-cancer)
 * **Limpieza y codificación:** Eliminación de espacios en los encabezados y mapeo de variables binarias `{1, 2}` a `{0, 1}` (`dataset_limpio_pulmon.csv`).
 * **Tratamiento del desbalanceo:** El dataset contiene un 87,38% de casos positivos frente a un 12,62% de sanos, lo que se resuelve aplicando **pesos por clase (*class weights*)** inversamente proporcionales a su frecuencia durante el entrenamiento.
 * **Estandarización sin fuga de datos:** Normalización ajustada exclusivamente sobre el conjunto de entrenamiento (`80%`) y aplicada al conjunto de prueba (`20%`).
@@ -60,3 +60,4 @@ Proyecto-final-AA/
 ├── figures/                         # Figuras del EDA y resultados
 ├── Entrega_3.pdf                    # Memoria del proyecto
 └── README.md
+```
