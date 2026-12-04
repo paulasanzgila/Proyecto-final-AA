@@ -54,5 +54,5 @@ Proyecto-final-AA/
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/paulasanzgila/Proyecto-final-AA.git](https://github.com/paulasanzgila/Proyecto-final-AA.git)
-   cd Proyecto-final-AA
+  git clone https://github.com/paulasanzgila/Proyecto-final-AA.git
+cd Proyecto-final-AA
